@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Mathew McKnight portfolio</title>
+<meta name="description" content="Aerospace engineering student at Ohio State. High powered rocket, CFD in ANSYS and an autonomous robot.">
+<meta property="og:title" content="Mathew McKnight, aerospace engineering portfolio">
+<meta property="og:description" content="High powered rocket, CFD in ANSYS and an autonomous robot.">
+<meta property="og:image" content="https://mathewmck.github.io/img/launch.jpg">
+<meta property="og:url" content="https://mathewmck.github.io/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@600&display=swap">
+<style>
+:root{color-scheme:light;--blue:#155a9c;--deep:#0f4377;--red:#c8202f;--ink:#14202b;--pale:#e4eef7}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.55 Barlow,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Barlow Semi Condensed",Barlow,Arial,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(32px,4.4vw,44px)}h3{font-size:23px;margin-bottom:8px}
+p{margin:0 0 12px;max-width:66ch}a{color:inherit;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.band{padding:clamp(36px,5vw,68px) max(5vw,16px)}.band>*{max-width:1160px;margin-inline:auto}
+.blue{background:var(--blue);color:#fff}.pale{background:var(--pale)}
+nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-bottom:clamp(20px,3vw,40px)!important}
+nav a,.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:5fr 7fr;gap:12px 48px;align-items:center}.top h1{margin-bottom:16px}
+figure{margin:0}img{display:block;width:100%;height:auto}figcaption{font-size:15px;margin-top:10px}
+.parts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-block:0 34px}.parts img{height:270px;object-fit:contain;background:var(--pale);padding:20px;border-radius:4px}.parts b{display:block;font-size:19px;font-weight:600}
+.top p{font-size:19px}.links{display:flex;flex-wrap:wrap;gap:0 24px}
+.note{font-size:15px;margin:8px auto 0}
+.sub{font-weight:500;font-size:19px;margin:10px auto 28px}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-block:0 6px}
+.nums>div{border-top:3px solid var(--blue);padding-top:10px}
+.num{font-size:clamp(30px,4.2vw,46px);color:var(--blue);white-space:nowrap}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 40px;margin-top:36px}
+ol.flow{list-style:none;padding:0;margin:26px auto;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.flow li{background:var(--deep);padding:18px;border-radius:4px}.flow b{display:block;font-size:19px;font-weight:600;line-height:1.25;margin-bottom:6px}
+.flow li.bad{background:#fff;color:var(--ink)}.flow li.bad b{color:var(--red)}
+.fly{display:grid;grid-template-columns:5fr 8fr;gap:24px 44px;align-items:center}.fly .flow{grid-template-columns:1fr 1fr}video{display:block;width:100%;border-radius:4px;background:#000}.still,.pr{display:none}.fly video{aspect-ratio:720/794}.fly img{border-radius:4px}
+.code{grid-template-columns:7fr 6fr;margin-top:28px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px 32px;margin-bottom:32px}.pair h3{margin-top:18px}#cfd img{border-radius:4px}.chan{grid-template-columns:7fr 5fr;gap:20px 32px}
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:28px}.shots img,.shots video{aspect-ratio:4/3;object-fit:cover;border-radius:4px}.mine{display:grid;grid-template-columns:5fr 8fr;gap:20px 40px;align-items:center}.mine h3+p{margin-bottom:22px}.mine img{border-radius:4px}
+@media(max-width:760px){.top,.cols,.mine,.fly,.pair{grid-template-columns:1fr}.nums,ol.flow{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.shots{grid-template-columns:1fr}.parts{grid-template-columns:1fr}.parts img{height:230px}}
+@media(max-width:460px){nav{gap:0 14px}nav a{font-size:16px}ol.flow{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@page{size:letter;margin:0}
+@media print{
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-size:10.2pt;line-height:1.36}nav{display:none}.band{padding:.19in .6in}
+h1{font-size:32pt}h2{font-size:21pt}h3{font-size:13.5pt;margin-bottom:4px}p{margin-bottom:7px}
+.top{grid-template-columns:1fr 1.25fr;gap:24px}.top h1{margin-bottom:10px}.top p,.sub{font-size:11.5pt}.links a{min-height:24px}.sub{margin-block:3px 10px}.note{font-size:9.5pt}
+.parts{grid-template-columns:repeat(3,1fr);gap:14px;margin-block:0 16px}.parts img{height:1.75in;padding:10px}.parts b{font-size:11.5pt}figcaption{font-size:9.5pt;margin-top:6px}.num{font-size:24pt}.nums{grid-template-columns:repeat(4,1fr)}
+.cols{grid-template-columns:repeat(3,1fr);gap:20px;margin-top:18px}
+ol.flow{grid-template-columns:repeat(4,1fr);gap:10px;margin-block:11px}.flow li{padding:9px 11px}.flow b{font-size:11.5pt}
+video,.web{display:none}.still{display:block}.pr{display:inline}.fly{grid-template-columns:1.75in 1fr;gap:.25in}.fly .flow{grid-template-columns:1fr 1fr;gap:7px;margin-block:8px}.fly .flow li{padding:6px 9px;font-size:9.4pt}.fly .flow b{margin-bottom:1px}.pair{grid-template-columns:1fr 1fr;gap:.25in;margin-bottom:12px}.pair h3{margin-top:9px}.mine{grid-template-columns:2.6in 1fr;gap:20px}.mine h3+p{margin-bottom:8px}.shots{grid-template-columns:repeat(3,1fr);gap:12px;margin-top:8px}.shots img{aspect-ratio:4/3}#robot{font-size:10.8pt}.code{grid-template-columns:3.6in 1fr;margin-top:16px}.chan{grid-template-columns:4.1in 1fr;gap:.25in}figcaption{margin-top:3px}
+
+.brk{break-before:page}#rocket{padding-top:.4in}.band{break-inside:avoid}}
+</style></head><body>
+<header class="band blue">
+<nav aria-label="Sections"><a href="#rocket">Rocket</a><a href="#cfd">CFD</a><a href="#robot">Robot</a></nav>
+<div class="top"><div><h1>Mathew McKnight</h1><p>Aerospace engineering student at The Ohio State University, graduating May 2028.</p>
+<p>Seeking a Summer 2027 engineering internship. Available from May 2027 and open to relocating anywhere in the U.S.</p>
+<div class="links"><a href="mailto:mathewmck11@gmail.com">mathewmck11@gmail.com</a><a href="https://www.linkedin.com/in/mathew-mcknight-5a5984331">LinkedIn</a></div></div>
+<figure><img src="img/assembly.png" width="935" height="630" alt="Onshape model of the assembled L1 rocket with nose cone, body tube and four-fin fin can"><figcaption>My high powered L1 rocket, assembled in Onshape</figcaption></figure></div>
+</header>
+<main>
+<section class="band" id="rocket"><h2>High powered L1 rocket</h2><p class="sub">Individual project, Fall 2026. Onshape, OpenRocket, 3D printing.</p>
+<div class="parts"><figure><img src="img/nose-cone.png" alt="Onshape model of the nose cone"><figcaption><b>Nose cone</b>Curved profile with a shoulder that fits into the body tube.</figcaption></figure>
+<figure><img src="img/fin-can.png" alt="Onshape model of the fin can"><figcaption><b>Fin can</b>Four fins and their sleeve modeled as one part.</figcaption></figure>
+<figure><img src="img/motor-retention.png" alt="Onshape model of the motor retention"><figcaption><b>Motor retention</b>Motor tube with two flanges and a ribbed end cap.</figcaption></figure>
+</div>
+<div class="nums"><div><div class="num">2,491 ft</div>apogee</div><div><div class="num">574 ft/s</div>maximum velocity</div><div><div class="num">418 ft/s²</div>maximum acceleration</div><div><div class="num">1.45</div>stability, in calibers</div></div>
+<p class="note">Predicted flight performance from my final OpenRocket simulation.</p>
+<div class="cols">
+<div><h3>One system, not separate parts</h3><p>I first treated the nose cone, fin can and motor retention as separate parts. That did not work. Every fin change moved the center of pressure, which changed the stability and sent me back to weight and length. I kept iterating in OpenRocket until the whole design worked together.</p></div>
+<div><h3>Designed to be printed</h3><p>Some of my early parts would have printed slowly, wasted material or had thin sections likely to fail. I applied DFM principles and redesigned them to cut print time and material while keeping the strength.</p></div>
+<div><h3>Checked before it was built</h3><p>I modeled the full assembly in Onshape and verified component clearances before fabrication, so I would not learn that the motor did not fit after the fin can was already printed.</p></div></div></section>
+<section class="band blue brk"><div class="fly"><figure><video muted loop playsinline controls preload="metadata" poster="img/launch.jpg" aria-label="The L1 rocket climbing off the pad above a farm field"><source src="img/launch.mp4" type="video/mp4"></video><img class="still" src="img/launch.jpg" alt="The L1 rocket climbing off the pad above a farm field"><figcaption><span class="web">The launch, November 2026, shown at half speed</span><span class="pr">The launch, November 2026</span></figcaption></figure>
+<div><h2>It flew to plan, then a printed part broke</h2>
+<ol class="flow"><li><b>Launch and flight</b>The rocket launched and flew as planned.</li><li><b>Parachute deployed</b>The load went into the 3D-printed part that held the shock cord and parachute.</li><li class="bad"><b>The printed part broke</b>It had not been printed fully solid.</li><li class="bad"><b>The nose cone broke</b>That damage is why the flight did not earn my L1 certification.</li></ol>
+<p>This flight showed me that a part can fit in the assembly and still fail if it is not printed for the load it carries. The part that holds the parachute needs to be printed fully solid, and print settings are part of the design.</p></div></div></section>
+<section class="band" id="cfd"><h2>CFD in ANSYS</h2><p class="sub">Flow around an airfoil and through a narrowing channel. ANSYS 2025 R2.</p>
+<div class="pair"><div><figure><img src="img/cfd-streamlines.png" alt="ANSYS velocity streamlines around an airfoil, faster above and slower below"><figcaption>Velocity streamlines, zoomed in, 1.0 to 1.9 m/s</figcaption></figure>
+<h3>Velocity around an airfoil</h3><p>I used streamlines to see how the air moves around an airfoil. The orange lines above the airfoil show the flow speeding up, while the blue lines just below it show the flow slowing down. Farther downstream, the lines even out to nearly the same speed.</p></div>
+<div><figure><img src="img/cfd-airfoil-pressure.png" alt="ANSYS pressure contours around an airfoil, low above and high under the leading edge"><figcaption>Pressure contours, zoomed in, about −1.4 to 1.0 Pa</figcaption></figure>
+<h3>Pressure around an airfoil</h3><p>The pressure plot explains where lift comes from. The lowest pressure sits over the front of the upper surface, and the highest pressure is at the leading edge, just underneath. That difference is what pushes the airfoil up.</p></div></div>
+<div class="mine chan"><figure><img src="img/cfd-channel.png" alt="ANSYS pressure contours in a channel, high at both ends and lowest at the narrow middle"><figcaption>Gauge pressure contours, about −42,000 to 2,450 Pa</figcaption></figure>
+<div><h3>Pressure in a narrowing channel</h3><p>I also modeled flow through a channel that narrows in the middle and widens again. The pressure is highest at the two ends and lowest at the throat, where the flow has to speed up to fit through. From the inlet to the throat, I calculated a drop of about 38.9 kPa, from 101.3 to 62.4 kPa absolute. The pressure then rises again as the channel opens back up.</p></div></div></section>
+<section class="band pale brk" id="robot"><h2>Autonomous LEGO robot</h2><p class="sub">Team project, Spring 2025. LEGO EV3, LabVIEW, sensors, motors.</p>
+<div class="mine"><div><h3>My part</h3><p>I helped build the robot, helped code it in LabVIEW, and helped create the flowchart that split the project into tasks we could build and test. The forklift and bin designs were a team effort.</p>
+<h3>The problem</h3><p>The robot had to complete several tasks in a row with no human input, and I had never used LabVIEW. It would follow the line on one run and drift off on the next.</p></div>
+<figure><img src="img/task-flowchart.jpg" alt="Hand-drawn flowchart splitting the robot into autonomous code, correct bin placement and return to the starting point"><figcaption>The flowchart I helped create to plan the work</figcaption></figure></div>
+<div class="shots"><figure><video muted loop playsinline controls preload="metadata" poster="img/robot-line.jpg" aria-label="The robot driving along a black tape line"><source src="img/robot-line.mp4" type="video/mp4"></video><img class="still" src="img/robot-line.jpg" alt="The robot driving along a black tape line"><figcaption>Following the black line</figcaption></figure>
+<figure><video muted loop playsinline controls preload="metadata" poster="img/robot-lift.jpg" aria-label="The robot lifting a cardboard bin with its forks"><source src="img/robot-lift.mp4" type="video/mp4"></video><img class="still" src="img/robot-lift.jpg" alt="The robot lifting a cardboard bin with its forks"><figcaption>Lifting a bin with the forks</figcaption></figure>
+<figure><img src="img/bin-designs.jpg" alt="Dimensioned pencil sketch of a bin beside a cardboard prototype"><figcaption>Bin design and cardboard prototype</figcaption></figure></div>
+<div class="mine code"><figure><img src="img/labview-code.jpg" alt="LabVIEW block diagram: two reflected-light sensors compared with 18, driving two large motors inside a loop"><figcaption>Our LabVIEW code for steering</figcaption></figure>
+<div><h3>How it steers</h3><p>The loop reads two reflected-light sensors and compares each reading with a threshold of 18. The result decides which way to turn, by running the two drive motors in opposite directions for 200 milliseconds before driving straight again.</p>
+<h3>The result</h3><p>The robot could drive, follow the line, and pick up and drop off bins. It sorted some of the materials correctly but not all of them, and the return to the starting point was still unfinished. When we disagreed on a fix, we tried both and let the results decide. I learned to troubleshoot methodically.</p></div></div></section>
+</main>
+<script>
+{const vids=document.querySelectorAll('video');
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&'IntersectionObserver' in window){
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const p=e.target.play();if(p)p.catch(()=>{})}else e.target.pause()}),{threshold:.4});
+vids.forEach(v=>{v.muted=true;seen.observe(v)})}}
+</script></body></html>
